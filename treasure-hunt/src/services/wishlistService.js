@@ -1,7 +1,10 @@
 import axios from "axios";
 
-const API_URL =
-  "http://localhost:5000/api/wishlist";
+// const API_URL =
+//   "http://localhost:5000/api/wishlist";
+
+  const API_URL =
+  "https://rakshabandhan-special-u68i.onrender.com.";
 
 
 export const verifyWishlistAccess = async (
